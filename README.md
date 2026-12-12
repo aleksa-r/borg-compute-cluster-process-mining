@@ -3,12 +3,15 @@
 [![CI](https://github.com/aleksa-r/borg-compute-cluster-process-mining/actions/workflows/ci.yml/badge.svg)](https://github.com/aleksa-r/borg-compute-cluster-process-mining/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://cluster-process-explorer.streamlit.app)
 
 **How do jobs really move through a compute cluster?** `clusterpm` turns scheduler event
 logs, such as Google's public **Borg traces**, into process maps, trace variants, SLA
 tables per priority tier and cluster-load curves. It ships with a real sample of the
 Google 2011 trace, so it works out of the box, and includes a web app for people who
 don't want to write code.
+
+**▶ Try it online, no installation: [cluster-process-explorer.streamlit.app](https://cluster-process-explorer.streamlit.app)**
 
 ![Web app](docs/app_screenshot.png)
 
