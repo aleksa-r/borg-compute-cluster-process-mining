@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clusterpm"
+version = "1.0.0"
+description = "Process mining and SLA analytics for cluster scheduler event logs, with a real sample of Google's Borg trace."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Aleksa Radosavčević", email = "aleksaradosavcevic@gmail.com" }]
+requires-python = ">=3.10"
+keywords = ["process-mining", "borg", "google-cluster-data", "scheduling", "sla", "event-log"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: System :: Distributed Computing",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "tabulate>=0.9",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.36"]
+bigquery = ["google-cloud-bigquery>=3", "db-dtypes>=1"]
+pm4py = ["pm4py>=2.7"]  # AGPL-3.0, optional
+dev = ["pytest>=7", "ruff>=0.4", "streamlit>=1.36"]
+
+[project.scripts]
+clusterpm = "clusterpm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"clusterpm.data" = ["*.csv.gz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

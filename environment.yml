@@ -1,0 +1,17 @@
+# conda env create -f environment.yml && conda activate clusterpm
+name: clusterpm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy>=1.24
+  - pandas>=2.0
+  - matplotlib>=3.7
+  - tabulate>=0.9
+  - streamlit>=1.36
+  - python-graphviz   # optional: render dfg.dot to images
+  - pytest
+  - ruff
+  - pip
+  - pip:
+      - -e .
