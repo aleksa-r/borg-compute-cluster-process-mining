@@ -1,6 +1,6 @@
 # 🖥️ clusterpm: process mining for cluster schedulers
 
-[![CI](https://github.com/aleksa-r/borg-compute-cluster-process-mining/actions/workflows/ci.yml/badge.svg)](https://github.com/aleksa-r/borg-compute-cluster-process-mining/actions/workflows/ci.yml)
+[![CI](https://github.com/aleksa-r/clusterpm/actions/workflows/ci.yml/badge.svg)](https://github.com/aleksa-r/clusterpm/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://cluster-process-explorer.streamlit.app)
@@ -18,8 +18,8 @@ don't want to write code.
 ## Quick start
 
 ```bash
-git clone https://github.com/aleksa-r/borg-compute-cluster-process-mining.git
-cd borg-compute-cluster-process-mining
+git clone https://github.com/aleksa-r/clusterpm.git
+cd clusterpm
 pip install -e ".[app]"              # or: conda env create -f environment.yml
 streamlit run app/streamlit_app.py   # web app
 python examples/demo.py              # report on the bundled Borg sample -> demo_output/
